@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Baby Flappy Bird</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="parallax-background">
+            <div class="parallax-layer" id="bg-far"></div>
+            <div class="parallax-layer" id="bg-mid"></div>
+            <div class="parallax-layer" id="bg-near"></div>
+        </div>
+        <div id="start-screen" class="clickable-screen">
+            <div class="start-content">
+                <h1>Baby Flappy Bird</h1>
+                <p>Click or Tap to Start</p>
+            </div>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <div class="game-over-content">
+                <h2>Game Over</h2>
+                <p>Your Score: <span id="final-score">0</span></p>
+                <button id="restart-button">Restart</button>
+            </div>
+        </div>
+        <div id="game-ui" class="hidden">
+            <div id="bird">
+                <div id="bird-eye"></div>
+                <div id="bird-bill"></div>
+                <div id="bird-wing"></div>
+            </div>
+            <div id="score-container">
+                <div id="score">Score: <span id="score-value">0</span></div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="game.js"></script>
+</body>
+</html>
